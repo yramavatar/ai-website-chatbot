@@ -31,7 +31,7 @@ Retrieval uses BM25 keyword scoring, so there is no vector database to host or p
 
 - C# / .NET 8, ASP.NET Core minimal API
 - Claude API through the official [Anthropic .NET SDK](https://www.nuget.org/packages/Anthropic) (model `claude-opus-5-5`, low effort for quick answers, with server-side refusal fallback)
-- Vanilla JavaScript widget (no framework, about 6 KB)
+- Vanilla JavaScript widget (no framework, about 5 KB)
 - xUnit + `WebApplicationFactory` integration tests
 - Docker and GitHub Actions CI
 
