@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lakeside Dental Care (AI chatbot demo)</title>
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1f2937;background:#f0fdfa}
+    header{background:#0f766e;color:#fff;padding:22px 8vw}
+    header h1{margin:0;font-size:26px}
+    main{padding:40px 8vw;max-width:900px}
+    .hero{font-size:20px;line-height:1.5}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+    .card h3{margin:0 0 6px;color:#0f766e}
+    .note{margin-top:36px;padding:14px 18px;background:#fff7ed;border-left:4px solid #f97316;border-radius:6px}
+    code{background:#e5e7eb;padding:2px 6px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <header><h1>🦷 Lakeside Dental Care</h1></header>
+  <main>
+    <p class="hero">Gentle family dentistry in Lakeview Town. Open six days a week, with emergency slots every weekday.</p>
+    <div class="cards">
+      <div class="card"><h3>Check-ups</h3>Check-up with X-ray from $40, cleaning from $60.</div>
+      <div class="card"><h3>Whitening</h3>A brighter smile in one 90-minute visit.</div>
+      <div class="card"><h3>Emergencies</h3>Toothache? Call early for a same-day slot.</div>
+    </div>
+    <div class="note">
+      <strong>This is a demo website.</strong> Click the chat button at the bottom right and ask things like
+      <em>"Are you open on Saturday?"</em>, <em>"How much is whitening?"</em> or <em>"Do you take SmileSure insurance?"</em>.
+      The widget is added with one line: <code>&lt;script src="/widget.js"&gt;&lt;/script&gt;</code>
+    </div>
+  </main>
+  <script src="/widget.js" data-title="Lakeside Dental assistant" data-color="#0f766e"></script>
+</body>
+</html>
